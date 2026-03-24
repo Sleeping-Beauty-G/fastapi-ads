@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pycache
+*.pytest_cache/
+*.coverage
+*.egg-info/
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# PyCharm
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Logs
+*.log
+
+# Docker
+*.pid
+*.sock
+
+# Byte-compiled / temp files
+*.DS_Store
+*.swp
+*.swo
+*.tmp
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env

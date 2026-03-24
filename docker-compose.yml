@@ -1,0 +1,9 @@
+version: '3.9'
+
+services:
+  ads:
+    build: .
+    ports:
+      - "9999:9999"
+    volumes:
+      - ./ads.db:/app/ads.db
